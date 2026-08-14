@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>InvoiceMatch AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>InvoiceMatch AI</h1>
+    <p>Procure-to-Pay · Three-Way Invoice Matching</p>
+
+    <!-- KPI CARDS -->
+    <div class="kpis">
+
+        <div class="card">
+            <h3>Total Invoices</h3>
+            <p id="total">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Matched</h3>
+            <p id="matched">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Mismatched</h3>
+            <p id="mismatched">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Mismatch Rate</h3>
+            <p id="rate">0%</p>
+        </div>
+
+    </div>
+
+
+    <!-- INVOICE WORKLIST -->
+
+    <h2>Invoice Worklist</h2>
+
+    <table>
+
+        <thead>
+            <tr>
+                <th>Invoice</th>
+                <th>Vendor</th>
+                <th>Amount</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="invoiceTable"></tbody>
+
+    </table>
+
+
+    <!-- DETAILS -->
+
+    <div id="details"></div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
